@@ -1,0 +1,4 @@
+# Default funding links for every OpenIRL repository without its own FUNDING.yml.
+# Enable once GitHub Sponsors for the OpenIRL organization is live:
+# github: [OpenIRL]
+custom: ["https://streamelements.com/servusrene/tip"]
